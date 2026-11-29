@@ -1,0 +1,1 @@
+This portfolio assignment is a draft. Help with plain HTML/CSS and optional simple JavaScript. Preserve student voice; cite all AI help in visible credits and near generated code. Do not invent live/source project URLs. Keep all project content accessible without JavaScript. Final grading and AI policy require the teacher's released assignment.
