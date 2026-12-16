@@ -1,7 +1,5 @@
 # Open, preview, and save your project
 
-Use your own repository created by Classroom50. Do not fork the class starter.
-
 ## Codespaces or VS Code
 
 Run `npm start` in the terminal. Open port **5500** in Codespaces, or visit http://localhost:5500 locally. Save your file and Live Server reloads the preview. Stop the server with Ctrl+C. Node.js is required and the first run may need internet access. If the port is busy, stop the earlier preview first.
