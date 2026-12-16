@@ -1,23 +1,31 @@
-# Web Design Portfolio — draft project, 2026–27
+# Web Design Portfolio · 2026–27 draft
 
-This draft carries forward last year's hero / landing page, project sections, and source-credit structure. Mr. Hinkle will finalize the assignment before release. You can start collecting project links now.
+Build a public portfolio that shows your work and feels like something **you** designed. Give a visitor a clear way into the site and a reason to remember it.
 
-## Preview
+## Start here
 
-Run `npm start`, then open port **5500**. See [SandboxOverview.md](SandboxOverview.md) for github.dev + GitHub Pages, StackBlitz, or opening the downloaded index.html directly. This is plain HTML/CSS with an optional ordinary script; there is no build step.
+1. After Mr. Hinkle releases the assignment, accept it in Classroom50 and open **your** repository.
+2. In Codespaces or VS Code with Node.js, run `npm start`. Open port **5500** in Codespaces, or open [localhost:5500](http://localhost:5500) on your computer. Save a file and the preview reloads. Press Ctrl+C to stop the server. The first run may need internet access to get Live Server.
+3. Open `index.html` for content and layout, `style/hero.css` for the landing page, and `style/main.css` for the rest of the site. Use `scripts/main.js` when you are ready to add a behavior.
+4. Sketch your landing page and navigation, and use [TODO.md](TODO.md) to plan and test your work. See the [preview guide](SandboxOverview.md) for GitHub’s browser editor, StackBlitz, and offline preview.
 
-## First task: make your work easy to find
+## What to make
 
-Replace the display name, About Me, and placeholder text in `index.html`. Use a classroom display name and content appropriate for a public website. Add your real **published page** and **source repository** links for CYOA, Recipe, Business Card, Imitation (both versions), and CSS Zen Garden. Do not link the class starter as your source. If a page is not published yet, say so and include the actual source link; do not invent a URL or leave a dead button.
+- Design a landing page and an About Me section that introduce you as a designer. Write in your own voice and use a classroom display name you’re comfortable publishing.
+- Give visitors a clear way to find CYOA, Recipe, Business Card, both versions of Imitation, and CSS Zen Garden. For each project, explain what you made, a choice you made, and what you learned. As a starting point, pick two projects to showcase with more detail.
+- Add each project’s live page and your source repository where available. Use the actual team repository for a group CYOA. Label an unpublished page honestly and link the source if the intended audience can open it. For Zen Garden, use your own preview first and add the exact shared gallery link when it is available.
+- Make intentional choices about contrast, repetition, alignment, grouping, typography, and color. Try the site at phone and desktop widths, with the keyboard, and with JavaScript disabled. A visitor should always be able to reach the projects.
+- Credit images, fonts, outside code, and other sources on the site. If your teacher authorizes AI use and you use it, credit it on the site and add a comment near code you kept or adapted.
 
-The Zen Garden link can start with your own published page. Add the shared gallery's exact #design URL after Mr. Hinkle publishes it. Copy that URL from the gallery; a repository link is different from a published page.
+## Interaction and process
 
-## Draft goals
+Mr. Hinkle will confirm the interaction requirement, available tracks, honors expectations, and due date in the released assignment. You can start with HTML and CSS today. If the class uses the two-track option, both tracks will build the same portfolio and show evidence of revision.
 
-- A clear landing page and navigation to your work.
-- A short explanation of each project's purpose, one design decision, and something you learned.
-- Consistent CRAG, typography, color, visible keyboard focus, and readable layouts on small and large screens.
-- Source and AI credits in the visible Sources & Attribution section and near any generated code.
-- Honors extension carried over for teacher review: a thoughtful hidden easter egg that does not block core navigation.
+- **Hand-code** your site using your sketch, class examples, documentation, and feedback. Keep short notes that show what you tried, what you tested, and what you changed.
+- **Prompt and revise** with an approved AI tool if you choose that track. Start from your own sketch, ask for one focused change at a time, test the result, and capture your prompt and your decision to keep, change, or reject the output. Be ready to explain the code you use.
 
-Keep the existing hero and main styles or replace them with your own. JavaScript is optional for the initial portfolio; links and project content must work without it. The final scoring criteria, deadline, and honors expectations will come from Mr. Hinkle's revised assignment.
+For a small vanilla JavaScript interaction, try a button that toggles a display preference or opens an optional extra. Practice the pattern in [Disco Cats](https://cat-in-box.netlify.app/#vanilla-0). For honors, brainstorm an optional surprise that fits your design and tell Mr. Hinkle how to find it.
+
+## Publish and submit
+
+Commit and push your work. Enable GitHub Pages from **main / (root)** if your repo settings allow it, or ask Mr. Hinkle for help. Open the published site and test its links in a signed-out window. Submit your live URL, repository URL, and the process evidence listed in the released Classroom assignment.
