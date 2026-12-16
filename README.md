@@ -5,7 +5,7 @@ Build a public portfolio that shows your work and feels like something **you** d
 ## Start here
 
 1. In Codespaces or VS Code with Node.js, run `npm start`. Open port **5500** in Codespaces, or open [localhost:5500](http://localhost:5500) on your computer. Save a file and the preview reloads. Press Ctrl+C to stop the server. The first run may need internet access to get Live Server.
-2. Open `index.html` for content and layout, `style/hero.css` for the landing page, and `style/main.css` for the rest of the site. Use `scripts/main.js` when you are ready to add a behavior.
+2. Open `index.html` and search for `FIXME` to find the content to replace. Use `style/hero.css` for the landing page and `style/main.css` for the rest of the site. Use `scripts/main.js` when you are ready to add a behavior.
 3. Sketch your landing page and navigation, and use [TODO.md](TODO.md) to plan and test your work. See the [preview guide](SandboxOverview.md) for GitHub’s browser editor, StackBlitz, and offline preview.
 
 ## What to make
