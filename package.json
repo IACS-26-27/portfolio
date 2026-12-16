@@ -2,8 +2,11 @@
   "name": "web-design-portfolio",
   "version": "1.0.0",
   "private": true,
-  "description": "2026\u201327 Web Design static HTML/CSS project",
+  "description": "2026–27 Web Design static HTML/CSS project",
   "scripts": {
-    "start": "node tools/serve.mjs"
+    "start": "npx --yes live-server --no-browser --port=5500 ."
+  },
+  "devDependencies": {
+    "live-server": "1.2.2"
   }
 }

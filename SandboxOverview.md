@@ -1,10 +1,8 @@
 # Open, preview, and save your project
 
-Use your own repository created by Classroom50. Do not fork the class starter.
-
 ## Codespaces or VS Code
 
-Run `npm start` in the terminal. Open port **5500** in Codespaces. Save your file, then refresh the preview browser. Stop the server with Ctrl+C. No package installation is needed: the preview uses Node’s built-in server.
+Run `npm start` in the terminal. Open port **5500** in Codespaces, or visit http://localhost:5500 locally. Save your file and Live Server reloads the preview. Stop the server with Ctrl+C. Node.js is required and the first run may need internet access. If the port is busy, stop the earlier preview first.
 
 ## GitHub in the browser (press period)
 
@@ -20,4 +18,4 @@ Open your own repository in Codeflow using `https://pr.new/OWNER/REPO`. Replace 
 
 Save, commit, and push/sync. Then open github.com and check that a changed file contains your latest work. If StackBlitz puts changes on another branch, give Mr. Hinkle that branch link and merge into main before expecting Pages to update. Saving a file in an editor alone does not publish or back it up to GitHub.
 
-The pages themselves use ordinary relative HTML/CSS/script links: no build step, bundler, API key, or Node dependency is needed to view them. npm is only a convenient preview server.
+The pages themselves use ordinary relative HTML/CSS/script links: you can view the site directly in a browser without a build step or an API key. npm is only a convenient preview server.
