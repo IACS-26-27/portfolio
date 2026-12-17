@@ -1,6 +1,6 @@
-# Web Design Portfolio · 2026–27 draft
+# Web Design 1 Portfolio
 
-Build a public portfolio that shows your work and feels like something **you** designed. Give a visitor a clear way into the site and a reason to remember it.
+Build a public portfolio that shows your work and feels like something **you** designed. Choose the Hand-Tuned Site or Agent-Powered Page version. Both start with the requirements below.
 
 ## Start here
 
@@ -8,22 +8,35 @@ Build a public portfolio that shows your work and feels like something **you** d
 2. Open `index.html` and search for `FIXME` to find the content to replace. Use `style/hero.css` for the landing page and `style/main.css` for the rest of the site. Use `scripts/main.js` when you are ready to add a behavior.
 3. Sketch your landing page and navigation, and use [TODO.md](TODO.md) to plan and test your work. See the [preview guide](SandboxOverview.md) for GitHub’s browser editor, StackBlitz, and offline preview.
 
-## What to make
+## Requirements for both versions
 
-- Design a landing page and an About Me section that introduce you as a designer. Write in your own voice and use a classroom display name you’re comfortable publishing.
-- Give visitors a clear way to find CYOA, Recipe, Business Card, both versions of Imitation, and CSS Zen Garden. For each project, explain what you made, a choice you made, and what you learned. As a starting point, pick two projects to showcase with more detail.
+- **Make your colors, images, and fonts work together.** Design a landing page with a clear visual identity. Use contrast, repetition, alignment, and grouping to help visitors find their way.
+- **Set your type with care.** Customize fonts, sizes, line height, and spacing so headings guide the reader and paragraphs are comfortable to read.
+- **Make the site delightful to use.** Give visitors a small moment of discovery or satisfying feedback as they explore your work. Test at phone and desktop widths and with the keyboard.
+- **Include an About Me in your own voice and every Web Design project.** Give visitors a clear way to find Choose Your Own Adventure, Recipe, Business Card, both versions of Imitation, and CSS Zen Garden. For each project, explain what you made, a choice you made, and what you learned. Pick two projects to showcase with more detail.
 - Add each project’s live page and your source repository where available. Use the actual team repository for a group CYOA. Label an unpublished page honestly and link the source if the intended audience can open it. For Zen Garden, use your own preview first and add the exact shared gallery link when it is available.
-- Make intentional choices about contrast, repetition, alignment, grouping, typography, and color. Try the site at phone and desktop widths, with the keyboard, and with JavaScript disabled. A visitor should always be able to reach the projects.
-- Credit images, fonts, outside code, and other sources on the site. If your teacher authorizes AI use and you use it, credit it on the site and add a comment near code you kept or adapted.
+- **Share more if you like.** Personal artwork, hobbies, and other work you’re comfortable sharing are welcome.
+- **Make your credits easy to find.** Credit images, fonts, outside code, and other sources on the site. If you use approved AI assistance, credit it on the site and in comments near the code you kept or adapted.
 
-## Interaction and process
+**Your portfolio is a public website. Do not use your full name.** Use a first name, nickname, or classroom display name. Check your page title, About Me, and the project pages you link before sharing.
 
-Mr. Hinkle will confirm the interaction requirement, available tracks, honors expectations, and due date in the released assignment. You can start with HTML and CSS today. If the class uses the two-track option, both tracks will build the same portfolio and show evidence of revision.
+## Hand-Tuned Site
 
-- **Hand-code** your site using your sketch, class examples, documentation, and feedback. Keep short notes that show what you tried, what you tested, and what you changed.
-- **Prompt and revise** with an approved AI tool if you choose that track. Start from your own sketch, ask for one focused change at a time, test the result, and capture your prompt and your decision to keep, change, or reject the output. Be ready to explain the code you use.
+- **Build at least one JavaScript-powered interaction** that changes what a visitor sees or can do. Try a button that switches the color theme or opens a behind-the-scenes detail about a project.
+- **Make the site clear and usable with simple controls.** Use recognizable links, plainly labeled buttons, and visible keyboard focus. Check that visitors can still reach your projects with JavaScript turned off.
 
-For a small vanilla JavaScript interaction, try a button that toggles a display preference or opens an optional extra. Practice the pattern in [Disco Cats](https://cat-in-box.netlify.app/#vanilla-0). For honors, brainstorm an optional surprise that fits your design and tell Mr. Hinkle how to find it.
+## Agent-Powered Page
+
+- **Build a JavaScript-driven page with several custom effects** that fit your portfolio. For example, highlight the current section as someone scrolls, let visitors switch between project views, or reveal a project detail when they ask to see more.
+- **Design how people scroll and find credits.** Use scroll behavior that helps people stay oriented, and put useful credits near the work they describe or one obvious click away. Test that visitors can still read the content and reach project links with effects off.
+- Start with your own sketch. Use an approved AI tool for one focused change at a time, test the result, and record the prompt and what you kept, changed, or rejected.
+
+## Tutorials and revision
+
+- Practice a small vanilla JavaScript interaction with [Disco Cats](https://cat-in-box.netlify.app/#vanilla-0).
+- Browse Mr. Hinkle’s [Web Design tutorials](https://iacs-cs.github.io/web-design-instructions/tutorials/) for vanilla JavaScript walkthroughs on tabs, lightbox galleries, and timed typing.
+- See the [Portfolio Project How To’s](https://iacs-cs.github.io/web-design-instructions/portfolio-project/p5-how-tos.html) for more examples, including tab transitions and scrolling effects.
+- For either version, keep short notes on what you tried, tested, and changed. Be ready to demonstrate your work and explain the code behind an interaction. For honors, brainstorm a discoverable surprise that fits your design and tell Mr. Hinkle how to find it.
 
 ## Publish and submit
 
