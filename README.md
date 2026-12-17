@@ -16,7 +16,7 @@ Build a public portfolio that shows your work and feels like something **you** d
 - **Include an About Me in your own voice and every Web Design project.** Give visitors a clear way to find Choose Your Own Adventure, Recipe, Business Card, both versions of Imitation, and CSS Zen Garden. For each project, explain what you made, a choice you made, and what you learned. Pick two projects to showcase with more detail.
 - Add each project’s live page and your source repository where available. Use the actual team repository for a group CYOA. Label an unpublished page honestly and link the source if the intended audience can open it. For Zen Garden, use your own preview first and add the exact shared gallery link when it is available.
 - **Share more if you like.** Personal artwork, hobbies, and other work you’re comfortable sharing are welcome.
-- **Make your credits easy to find.** Credit images, fonts, outside code, and other sources on the site. If you use approved AI assistance, credit it on the site and in comments near the code you kept or adapted.
+- **Make your credits easy to find.** Keep the link to [citations.html](citations.html) on your portfolio. Use that page to credit images, fonts, outside code, and other sources. If you use approved AI assistance, credit it there and in comments near the code you kept or adapted.
 
 **Your portfolio is a public website. Do not use your full name.** Use a first name, nickname, or classroom display name. Check your page title, About Me, and the project pages you link before sharing.
 
@@ -31,12 +31,21 @@ Build a public portfolio that shows your work and feels like something **you** d
 - **Design how people scroll and find credits.** Use scroll behavior that helps people stay oriented, and put useful credits near the work they describe or one obvious click away. Test that visitors can still read the content and reach project links with effects off.
 - Start with your own sketch. Use an approved AI tool for one focused change at a time, test the result, and record the prompt and what you kept, changed, or rejected.
 
+## Honors requirement
+
+Build an Easter egg in addition to the interactions required for your version. Give it a hidden trigger and a payoff that fits the personality of your portfolio.
+
+- **Hand-Tuned Site.** Code one small surprise yourself. For example, clicking a tiny illustration could bring it to life and make it follow the pointer.
+- **Agent-Powered Page.** Build a more ambitious hidden experience. For example, a secret click sequence could launch a complete original arcade space shooter with controls, a score, and a way to restart. Give visitors a clear way back to the portfolio.
+
+In your submission, tell Mr. Hinkle how to find the Easter egg. Be ready to demo it and explain what triggers it and how the code responds.
+
 ## Tutorials and revision
 
 - Practice a small vanilla JavaScript interaction with [Disco Cats](https://cat-in-box.netlify.app/#vanilla-0).
 - Browse Mr. Hinkle’s [Web Design tutorials](https://iacs-cs.github.io/web-design-instructions/tutorials/) for vanilla JavaScript walkthroughs on tabs, lightbox galleries, and timed typing.
 - See the [Portfolio Project How To’s](https://iacs-cs.github.io/web-design-instructions/portfolio-project/p5-how-tos.html) for more examples, including tab transitions and scrolling effects.
-- For either version, keep short notes on what you tried, tested, and changed. Be ready to demonstrate your work and explain the code behind an interaction. For honors, brainstorm a discoverable surprise that fits your design and tell Mr. Hinkle how to find it.
+- For either version, keep short notes on what you tried, tested, and changed. Be ready to demonstrate your work and explain the code behind an interaction.
 
 ## Publish and submit
 

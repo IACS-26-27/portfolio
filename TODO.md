@@ -5,7 +5,8 @@
 - [ ] Verify my live and source links. Pick two projects to feature in more depth.
 - [ ] Choose colors, images, and fonts that work together. Tune type size, line height, and spacing. Test at phone and desktop widths.
 - [ ] Try the site by keyboard and check visible focus. Test links with JavaScript off.
-- [ ] Check my version's interaction requirements in the README. Credit all sources I used.
+- [ ] Check my version's interaction requirements in the README. If I'm taking the course for honors, test my Easter egg and include how to find it in my submission.
+- [ ] Fill in `citations.html`, check its link from my home page, and add comments near any code I borrowed or adapted with help.
 - [ ] Commit, push, and test the published portfolio as a visitor.
 
 ## Revision notes
